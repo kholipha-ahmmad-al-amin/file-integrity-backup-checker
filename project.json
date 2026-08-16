@@ -1,0 +1,14 @@
+{
+  "name": "file-integrity-backup-checker",
+  "title": "File Integrity Backup Checker",
+  "niche": "verify backup manifests with hashes and missing files",
+  "target_user": "small organizations",
+  "primary_skill": "file integrity automation",
+  "secondary_skills": "hashing, backup safety, CLI",
+  "stack": "Python, hashlib, CSV",
+  "kind": "python",
+  "workflow": "Compare a manifest with local fixture files and report changed or missing items.",
+  "expected_output": "Integrity report with action labels.",
+  "logic": "integrity",
+  "language": ""
+}
